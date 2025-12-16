@@ -9,3 +9,7 @@ class ShoppingCart {
 }
 
 module.exports = ShoppingCart;
+
+  removeItem(itemId) {
+    this.items = this.items.filter(item => item.id !== itemId);
+  }
